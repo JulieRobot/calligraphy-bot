@@ -7,6 +7,19 @@
 - **Public from day one.** The bot drafts the build log and social posts; the owner steers and approves.
 - **Hand progression:** brush pen (short, to tune arm motion) → broad-edge italic and blackletter (adds ink, dipping, paper) → copperplate (adds pressure). Copperplate is the goal.
 
+## Decisions so far (2026-12-26)
+
+- **Hands-on work:** the owner does it, in small blocks. So the setup must be low-maintenance, and the bot should run experiments without supervision.
+- **Training data:** start from the owner's own writing as a rough baseline. The bot also studies calligraphy manuals (public-domain copybooks and any courses the owner buys) to define what good looks like. After that it improves mostly through **self-practice**: write, photograph, grade against the target letterforms, adjust, repeat. Hiring local calligraphers is a later content idea, once there's traction.
+- **Location:** a persistent spot in the garage or a closed-off part of the house.
+- **Arm:** undecided (Lite 6 vs. PiPER).
+
+## How the bot works with little owner time
+
+- A small **Linux computer stays next to the arm**, and the bot can log into it remotely. It runs practice sessions, records video and grades results without anyone present.
+- **Practice sheets, not single cards:** each sheet holds dozens of attempts, so one paper swap gives many learning trials.
+- The owner's regular chores: refill ink, swap paper and nibs, approve posts. The target is about 15 minutes, a few times a week.
+
 ## Key design choice: split position from force
 
 The arm handles where the nib is and how it's angled. A small custom pen tool on the end of the arm handles how hard the nib presses: a compliant, spring- or voice-coil-loaded holder with a load cell, closing its own fast force loop at the gram level. Several university calligraphy robots use this pattern. It means we don't need an expensive arm with fine force control, and the pen tool is the most interesting thing we build.
@@ -18,11 +31,11 @@ The arm handles where the nib is and how it's angled. A small custom pen tool on
 | 6-axis arm | $2,000–4,400 | UFactory Lite 6 (about $3.6k arm, $4.4k kit) or AgileX PiPER (about $2–3.5k). Prices vary by seller. |
 | Force-controlled pen tool | $300–800 parts | Load cell, small linear actuator or voice coil, microcontroller, 3D-printed holder for standard oblique and straight holders. |
 | Capture rig | $500–1,000 | 2 global-shutter cameras, lighting, a force plate under the paper (measures nib force without modifying the pen), markers on the holder. |
-| Compute | $0–2,000 | Rent cloud GPUs at first; buy a local GPU box only if training becomes routine. |
+| Robot computer | $500–800 | Linux mini PC next to the arm, remotely accessible. Plus a USB-to-CAN adapter if PiPER. |
+| Training compute | $0–1,500 | Rent cloud GPUs at first; buy a local GPU box only if training becomes routine. |
 | Supplies | $300 | Nibs, holders, inks, papers, brush pens, cardstock. |
-| Hands-on help | $0–3,000 | Optional: a local part-time technician or robotics freelancer. See open questions. |
 | Contingency | about 15% | |
-| **Total** | **about $5k–9.5k** | |
+| **Total** | **about $4.5k–8.5k** | |
 
 ## Phases and rough timeline
 
