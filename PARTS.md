@@ -6,11 +6,12 @@ Prices are approximate as of late 2026. Check them at purchase. "Order now" cove
 
 | ✓ | Item | Approx. | Why / notes |
 |---|---|---|---|
-| ☐ | **AgileX PiPER 6-DoF arm**, arm only (no gripper needed) | $2,000–3,500 | [AgileX](https://global.agilex.ai/products/piper), [AIFIT Lab $1,999](https://aifitlab.com/collections/robotic-arm/products/agilex-piper-robotic-arm). Confirm with the seller that the box includes the **power supply**, the **USB-to-CAN module** and the **robot-side CAN cable**. |
-| ☐ | USB-to-CAN adapter (only if not included) | $30–60 | AgileX's own module, or [Waveshare USB-CAN-A](https://waveshare.com/usb-can-a.htm) |
+| ☐ | **AgileX PiPER arm**: Version **PiPER**, Accessory Kit **ONLY Arm** | $1,999 | [AIFIT Lab, this exact option](https://aifitlab.com/products/agilex-piper-robotic-arm?variant=45091056189576). The box includes the USB-to-CAN module, power adapter, power and communication cable, and base screws (PiPER manual §1.1). |
+| ☐ | PiPER **Flange (ONLY Accessory)** | $25 | [Same page, Flange option](https://aifitlab.com/products/agilex-piper-robotic-arm?variant=45094892142728). The pen tool bolts onto it, and the store publishes its CAD file. |
+| ☐ | PiPER **Desktop mount (ONLY Accessory)** | $35 | [Same page, Desktop mount option](https://aifitlab.com/products/agilex-piper-robotic-arm?variant=45094892175496). Bench mount until we make a custom plate. |
 | ☐ | **Mini PC** for the robot (Intel N100-class or better, 16 GB RAM, 512 GB SSD) | $250–500 | Runs Ubuntu, drives the arm and cameras, and stays on so the bot can log in remotely |
 | ☐ | **Heavy, rigid workbench**, steel or butcher block, about 120×60 cm | $200–400 | The arm must be bolted to something that doesn't flex or shake |
-| ☐ | Arm mounting plate (aluminum, about 10 mm thick) plus bolts or C-clamps | $50–100 | Bolt pattern from the PiPER manual; can be cut to order online |
+| ☐ | C-clamps or bolts to fix the desktop mount to the bench | $20–40 | The base uses a 70 mm square of M5 holes (manual §2.4.1). |
 | ☐ | **Emergency-stop button** wired into the arm's power line | $20–40 | Mushroom-head e-stop switch. A must-have with kids around. |
 | ☐ | 2× **global-shutter mono USB cameras** (Arducam OV9281, 1280×800) | $55–90 each | [AndyMark $55](https://andymark.com/am-5749). Sharp frames of a moving nib for grading and tracking the pen; no rolling-shutter blur. |
 | ☐ | **Content camera**, 4K webcam (e.g. Logitech Brio class) | $150–200 | Nice-looking color video for posts, order videos and streams |
