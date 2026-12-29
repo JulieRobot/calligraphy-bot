@@ -12,7 +12,7 @@
 - **Hands-on work:** the owner does it, in small blocks. So the setup must be low-maintenance, and the bot should run experiments without supervision.
 - **Training data:** start from the owner's own writing as a rough baseline. The bot also studies calligraphy manuals (public-domain copybooks and any courses the owner buys) to define what good looks like. After that it improves mostly through **self-practice**: write, photograph, grade against the target letterforms, adjust, repeat. Hiring local calligraphers is a later content idea, once there's traction.
 - **Location:** a persistent spot in the garage or a closed-off part of the house.
-- **Arm:** AgileX PiPER, chosen for its ±0.1 mm repeatability (Lite 6: ±0.5 mm), open low-level control and price. Parts list in [PARTS.md](PARTS.md).
+- **Arm:** AgileX PiPER (standard, arm only, plus flange and desktop mount), **ordered from AIFIT Lab 2026-12-28**. Chosen for its ±0.1 mm repeatability (Lite 6: ±0.5 mm), open low-level control and price. Parts list in [PARTS.md](PARTS.md).
 
 ## How the bot works with little owner time
 
