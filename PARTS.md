@@ -9,7 +9,7 @@ Prices are approximate as of late 2026. Check them at purchase. "Order now" cove
 | ☐ | **AgileX PiPER arm**: Version **PiPER**, Accessory Kit **ONLY Arm** | $1,999 | [AIFIT Lab, this exact option](https://aifitlab.com/products/agilex-piper-robotic-arm?variant=45091056189576). The box includes the USB-to-CAN module, power adapter, power and communication cable, and base screws (PiPER manual §1.1). |
 | ☐ | PiPER **Flange (ONLY Accessory)** | $25 | [Same page, Flange option](https://aifitlab.com/products/agilex-piper-robotic-arm?variant=45094892142728). The pen tool bolts onto it, and the store publishes its CAD file. |
 | ☐ | PiPER **Desktop mount (ONLY Accessory)** | $35 | [Same page, Desktop mount option](https://aifitlab.com/products/agilex-piper-robotic-arm?variant=45094892175496). Bench mount until we make a custom plate. |
-| ✔ | Robot computer | $0 for now | **Use an existing computer for now.** It must run Linux to talk to the arm's CAN adapter, so a Windows PC needs dual boot or a workaround. A dedicated mini PC ($250–500) can come later. |
+| ☐ | **Robot computer: Beelink EQ14** mini PC (Intel N150, 16 GB RAM, 500 GB SSD), wiped and running Ubuntu 24.04 | about $190–270 (check: RAM prices have risen) | [Beelink](https://www.bee-link.com/products/beelink-eq14-n150). Chosen over a Raspberry Pi 5: an x86 Linux box with hardware video encoding for recording, and a 16 GB Pi 5 now costs more ($385 after RAM price rises). |
 | ☐ | **Heavy, rigid workbench**, steel or butcher block, about 120×60 cm | $200–400 | The arm must be bolted to something that doesn't flex or shake |
 | ☐ | C-clamps or bolts to fix the desktop mount to the bench | $20–40 | The base uses a 70 mm square of M5 holes (manual §2.4.1). |
 | ☐ | **Emergency-stop button** wired into the arm's power line | $20–40 | Mushroom-head e-stop switch. A must-have with kids around. |
@@ -18,7 +18,7 @@ Prices are approximate as of late 2026. Check them at purchase. "Order now" cove
 | ☐ | Camera mounts: overhead boom arm plus a side clamp arm | $60–100 | Fixed, repeatable views |
 | ☐ | 2× **flicker-free** LED light panels, high CRI (95+), daylight, dimmable | $60–120 | Must say flicker-free: cheap LEDs strobe on fast cameras. Angled from both sides to cut glare off wet ink. |
 | ☐ | Smart plug for the arm power supply | $15 | The bot can power-cycle the arm remotely |
-| ✔ | 3D printer | owned | Pen tool, inkwell holder, paper jig |
+| ✔ | 3D printer: Elegoo Centauri Carbon (owned) | owned | Enclosed CoreXY. Pen tool, inkwell holder, paper jig. |
 
 ## Order later (Phase 2–3): the force-sensing pen tool
 
